@@ -1,0 +1,81 @@
+
+export const products = [
+  {
+    id: 1,
+    name: "Éternelle Radiance Serum",
+    route: "eternal-youth-serum",
+    description:
+      "A luxurious facial serum designed to complement your daily skincare ritual and leave your skin feeling refreshed and radiant.",
+    category: "Face Serum",
+    price: 169,
+    stock: 1120,
+    image: "/maison-selene-serum.png",
+    rating: 4.8,
+    tags: ["Radiance", "Daily Ritual", "Hydration"],
+  },
+  {
+    id: 2,
+    name: "Velours Hydrating Cream",
+    route: "silken-touch-moisturizer",
+    description:
+      "A silky moisturizing cream created to bring softness, comfort and hydration to your daily skincare routine.",
+    category: "Face Moisturizer",
+    price: 159,
+    stock: 185,
+    image: "/maison-selene-moisturizer.png",
+    rating: 4.7,
+    tags: ["Hydration", "Softness", "Daily Care"],
+  },
+  {
+    id: 3,
+    name: "Pureté Gentle Cleanser",
+    route: "pure-bliss-cleanser",
+    description:
+      "A gentle daily cleanser that helps remove makeup, impurities and excess residue while leaving the skin feeling comfortable.",
+    category: "Face Cleanser",
+    price: 139,
+    stock: 1150,
+    image: "/maison-selene-cleanser.png",
+    rating: 4.6,
+    tags: ["Cleansing", "Gentle Care", "Freshness"],
+  },
+  {
+    id: 4,
+    name: "Lumière Eye Cream",
+    route: "radiance-revival-eye-care",
+    description:
+      "A delicate eye care cream designed to make your skincare ritual feel more nourishing and complete.",
+    category: "Eye Care",
+    price: 249,
+    stock: 1100,
+    image: "/maison-selene-eye-cream.png",
+    rating: 4.9,
+    tags: ["Eye Care", "Nourishing", "Daily Ritual"],
+  },
+  {
+    id: 5,
+    name: "Nuit Précieuse Night Cream",
+    route: "velvet-veil-night-care",
+    description:
+      "A rich night cream created to accompany your evening skincare ritual and leave your skin feeling soft and nourished.",
+    category: "Night Care",
+    price: 379,
+    stock: 170,
+    image: "/maison-selene-night-cream.png",
+    rating: 4.7,
+    tags: ["Night Ritual", "Nourishing", "Softness"],
+  },
+  {
+    id: 6,
+    name: "Soleil Doré Sunscreen",
+    route: "glowShield-spf7-sunscreen",
+    description:
+      "A lightweight sunscreen designed to complete your morning skincare routine. Check the actual product label for its verified SPF rating.",
+    category: "Sun Protection",
+    price: 134,
+    stock: 2100,
+    image: "/maison-selene-sunscreen.png",
+    rating: 4.5,
+    tags: ["Sun Protection", "Daily Care", "Lightweight"],
+  },
+];
