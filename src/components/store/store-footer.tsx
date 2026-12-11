@@ -1,5 +1,6 @@
 
 import { MoonStar, Instagram, Facebook, Mail } from "lucide-react";
+import Link from "next/link";
 
 export default function Footer() {
   return (
@@ -9,7 +10,11 @@ export default function Footer() {
         {/* Brand */}
         <div className="flex flex-col items-center text-center md:items-start md:text-left">
           <div className="mb-5 flex items-center gap-3">
-            <MoonStar size={32} strokeWidth={1.1} className="text-[#c5a46d]" />
+            <MoonStar
+              size={32}
+              strokeWidth={1.1}
+              className="text-[#c5a46d]"
+            />
             <div>
               <h3 className="font-serif text-xl tracking-[0.18em]">
                 MAISON SÉLÈNE
@@ -33,18 +38,33 @@ export default function Footer() {
           </h4>
 
           <div className="flex flex-col gap-4 text-sm text-[#e8dfd1]">
-            <a href="/" className="transition hover:text-[#c5a46d]">
+            <Link
+              href="/"
+              className="transition hover:text-[#c5a46d]"
+            >
               Home
-            </a>
-            <a href="/#our-collection" className="transition hover:text-[#c5a46d]">
+            </Link>
+
+            <Link
+              href="/#our-collection"
+              className="transition hover:text-[#c5a46d]"
+            >
               Our Collection
-            </a>
-            <a href="/#client-favorites" className="transition hover:text-[#c5a46d]">
+            </Link>
+
+            <Link
+              href="/#client-favorites"
+              className="transition hover:text-[#c5a46d]"
+            >
               Best Sellers
-            </a>
-            <a href="/#about-the-brand" className="transition hover:text-[#c5a46d]">
+            </Link>
+
+            <Link
+              href="/#about-the-brand"
+              className="transition hover:text-[#c5a46d]"
+            >
               Our Philosophy
-            </a>
+            </Link>
           </div>
         </div>
 
@@ -65,6 +85,7 @@ export default function Footer() {
               placeholder="Your email address"
               className="min-w-0 flex-1 bg-transparent text-sm text-white outline-none placeholder:text-[#b8aa99]"
             />
+
             <button
               type="button"
               className="text-[10px] uppercase tracking-[0.2em] text-[#c5a46d] transition hover:text-white"
@@ -80,7 +101,10 @@ export default function Footer() {
               rel="noreferrer"
               aria-label="Instagram"
             >
-              <Instagram size={19} className="text-[#d4c8b9] transition hover:text-[#c5a46d]" />
+              <Instagram
+                size={19}
+                className="text-[#d4c8b9] transition hover:text-[#c5a46d]"
+              />
             </a>
 
             <a
@@ -89,11 +113,20 @@ export default function Footer() {
               rel="noreferrer"
               aria-label="Facebook"
             >
-              <Facebook size={19} className="text-[#d4c8b9] transition hover:text-[#c5a46d]" />
+              <Facebook
+                size={19}
+                className="text-[#d4c8b9] transition hover:text-[#c5a46d]"
+              />
             </a>
 
-            <a href="mailto:contact@maisonselene.com" aria-label="Email">
-              <Mail size={19} className="text-[#d4c8b9] transition hover:text-[#c5a46d]" />
+            <a
+              href="mailto:contact@maisonselene.com"
+              aria-label="Email"
+            >
+              <Mail
+                size={19}
+                className="text-[#d4c8b9] transition hover:text-[#c5a46d]"
+              />
             </a>
           </div>
         </div>
