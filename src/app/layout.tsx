@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { ThemeProvider } from "@/components/theme-provider";
 import { AppProvider } from "@/context/AppContext";
+// @ts-ignore - Next.js handles global CSS imports through generated declarations.
 import "./globals.css";
 
 const inter = Inter({
